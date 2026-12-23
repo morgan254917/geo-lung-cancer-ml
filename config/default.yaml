@@ -1,0 +1,15 @@
+gse_id: GSE10072
+random_state: 42
+test_size: 0.25
+n_splits: 5
+n_repeats: 5
+k_features: 500
+n_bootstrap: 1000
+n_jobs: -1
+models:
+  - logistic_l2
+  - logistic_l1
+  - random_forest
+  - gradient_boosting
+output_dir: outputs
+raw_dir: data/raw

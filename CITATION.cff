@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "geo-lung-cancer-ml: GSE10072 lung adenocarcinoma classification"
+type: software
+version: 0.1.0
+date-released: "2025-12-23"
+authors:
+  - family-names: Karichu
+    given-names: Morgan
+    email: karichumorgan@gmail.com
+    affiliation: "Kenya Agricultural and Livestock Research Organization (KALRO)"
+license: MIT
+repository-code: "https://github.com/morgan254917/geo-lung-cancer-ml"
+keywords:
+  - bioinformatics
+  - machine-learning
+  - gene-expression
+  - lung-adenocarcinoma
+  - GEO
+references:
+  - type: article
+    authors:
+      - name: "Landi MT, Dracheva T, Rotunno M, et al."
+    title: "Gene expression signature of cigarette smoking and its role in lung adenocarcinoma development and survival"
+    journal: "PLoS ONE"
+    year: 2008
+    volume: 3
+    issue: 2
+    start: e1651
